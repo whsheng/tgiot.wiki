@@ -38,7 +38,7 @@
 
 目标驾驶员信息表
 
-目标基本信息表
+目标基本信息表:objectid,objectname,mdttypeid,
 
 目标拥有者信息表
 
