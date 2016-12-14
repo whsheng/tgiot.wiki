@@ -47,6 +47,12 @@
 账号与目标关系表
 
 
+***
+
+[参考资料](http://ohi7mg1ce.bkt.clouddn.com/doc/mgdb.xls)
+
+
+
 
 
 
